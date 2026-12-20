@@ -1,3 +1,5 @@
+<img src="./Photo.jpg" alt="Darshan Choudhary" width="120" align="right" />
+ 
  # Hi, I'm Darshan Choudhary 👋
 
 **B.Tech IT Student (3rd Year) | Full-Stack Web Developer**  
