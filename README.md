@@ -36,9 +36,20 @@ I build practical web applications, student portals, and automation tools using 
 - **Public Speaking** — SWAYAM-NPTEL
 
 ---
+ ### 📫 Connect with Me
 
-### 📫 Connect with Me
-- **Portfolio:** https://darshanchoudhary1012-dev.github.io/Portfolio/
-- **LinkedIn:**  https://www.linkedin.com/in/darshan-choudhary1012/
-- **GitHub:**    https://github.com/darshanchoudhary1012-dev
-- **Email:**     darshanchoudhary1012@gmail.com
+<p align="left">
+  <a href="https://darshanchoudhary1012-dev.github.io/Portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white&logoSize=24" height="44" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/darshan-choudhary1012/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoSize=24" height="44" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/darshanchoudhary1012-dev" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white&logoSize=24" height="44" alt="GitHub" />
+  </a>
+  <a href="mailto:darshanchoudhary1012@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Send_Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white&logoSize=24" height="44" alt="Email" />
+  </a>
+</p>
+```[cite: 9]
