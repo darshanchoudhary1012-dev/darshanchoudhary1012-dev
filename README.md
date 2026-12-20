@@ -36,22 +36,23 @@ I build practical web applications, student portals, and automation tools using 
 - **Public Speaking** — SWAYAM-NPTEL
 
 ---
+
  ### 📫 Connect with Me
 
 <p align="left">
-  <a href="[https://darshanchoudhary1012-dev.github.io/Portfolio/](https://darshanchoudhary1012-dev.github.io/Portfolio/)" title="Portfolio">
-    <img src="[https://img.shields.io/badge/-Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/-Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)" height="48" alt="Portfolio" />
+  <a href="https://darshanchoudhary1012-dev.github.io/Portfolio/" target="_blank">
+    <img src="https://img.icons8.com/color/96/domain--v1.png" width="52" height="52" alt="Portfolio" />
   </a>
-  &nbsp;&nbsp;
-  <a href="[https://www.linkedin.com/in/darshan-choudhary1012/](https://www.linkedin.com/in/darshan-choudhary1012/)" title="LinkedIn">
-    <img src="[https://cdn.simpleicons.org/linkedin/0A66C2](https://cdn.simpleicons.org/linkedin/0A66C2)" width="56" height="56" alt="LinkedIn" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/darshan-choudhary1012/" target="_blank">
+    <img src="https://img.icons8.com/color/96/linkedin-circled--v1.png" width="52" height="52" alt="LinkedIn" />
   </a>
-  &nbsp;&nbsp;
-  <a href="[https://github.com/darshanchoudhary1012-dev](https://github.com/darshanchoudhary1012-dev)" title="GitHub">
-    <img src="[https://cdn.simpleicons.org/github/FFFFFF](https://cdn.simpleicons.org/github/FFFFFF)" width="56" height="56" alt="GitHub" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/darshanchoudhary1012-dev" target="_blank">
+    <img src="https://img.icons8.com/fluency/96/github.png" width="52" height="52" alt="GitHub" />
   </a>
-  &nbsp;&nbsp;
-  <a href="mailto:darshanchoudhary1012@gmail.com" title="Email">
-    <img src="[https://cdn.simpleicons.org/gmail/EA4335](https://cdn.simpleicons.org/gmail/EA4335)" width="56" height="56" alt="Email" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:darshanchoudhary1012@gmail.com">
+    <img src="https://img.icons8.com/color/96/gmail-new.png" width="52" height="52" alt="Email" />
   </a>
 </p>
