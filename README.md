@@ -39,17 +39,19 @@ I build practical web applications, student portals, and automation tools using 
  ### 📫 Connect with Me
 
 <p align="left">
-  <a href="https://darshanchoudhary1012-dev.github.io/Portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white&logoSize=24" height="44" alt="Portfolio" />
+  <a href="[https://darshanchoudhary1012-dev.github.io/Portfolio/](https://darshanchoudhary1012-dev.github.io/Portfolio/)" title="Portfolio">
+    <img src="[https://img.shields.io/badge/-Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/-Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)" height="48" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/darshan-choudhary1012/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoSize=24" height="44" alt="LinkedIn" />
+  &nbsp;&nbsp;
+  <a href="[https://www.linkedin.com/in/darshan-choudhary1012/](https://www.linkedin.com/in/darshan-choudhary1012/)" title="LinkedIn">
+    <img src="[https://cdn.simpleicons.org/linkedin/0A66C2](https://cdn.simpleicons.org/linkedin/0A66C2)" width="56" height="56" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/darshanchoudhary1012-dev" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white&logoSize=24" height="44" alt="GitHub" />
+  &nbsp;&nbsp;
+  <a href="[https://github.com/darshanchoudhary1012-dev](https://github.com/darshanchoudhary1012-dev)" title="GitHub">
+    <img src="[https://cdn.simpleicons.org/github/FFFFFF](https://cdn.simpleicons.org/github/FFFFFF)" width="56" height="56" alt="GitHub" />
   </a>
-  <a href="mailto:darshanchoudhary1012@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Send_Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white&logoSize=24" height="44" alt="Email" />
+  &nbsp;&nbsp;
+  <a href="mailto:darshanchoudhary1012@gmail.com" title="Email">
+    <img src="[https://cdn.simpleicons.org/gmail/EA4335](https://cdn.simpleicons.org/gmail/EA4335)" width="56" height="56" alt="Email" />
   </a>
 </p>
-```[cite: 9]
