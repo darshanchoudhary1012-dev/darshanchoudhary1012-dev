@@ -40,19 +40,8 @@ I build practical web applications, student portals, and automation tools using 
  ### 📫 Connect with Me
 
 <p align="left">
-  <a href="https://darshanchoudhary1012-dev.github.io/Portfolio/" target="_blank">
-    <img src="https://img.icons8.com/color/96/domain--v1.png" width="52" height="52" alt="Portfolio" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/darshan-choudhary1012/" target="_blank">
-    <img src="https://img.icons8.com/color/96/linkedin-circled--v1.png" width="52" height="52" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/darshanchoudhary1012-dev" target="_blank">
-    <img src="https://img.icons8.com/fluency/96/github.png" width="52" height="52" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:darshanchoudhary1012@gmail.com">
-    <img src="https://img.icons8.com/color/96/gmail-new.png" width="52" height="52" alt="Email" />
-  </a>
+  <a href="https://darshanchoudhary1012-dev.github.io/Portfolio/" target="_blank"><img src="https://img.icons8.com/color/96/domain--v1.png" width="52" height="52" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/darshan-choudhary1012/" target="_blank"><img src="https://img.icons8.com/color/96/linkedin-circled--v1.png" width="52" height="52" alt="LinkedIn" /></a>
+  <a href="https://github.com/darshanchoudhary1012-dev" target="_blank"><img src="https://img.icons8.com/fluency/96/github.png" width="52" height="52" alt="GitHub" /></a>
+  <a href="mailto:darshanchoudhary1012@gmail.com"><img src="https://img.icons8.com/color/96/gmail-new.png" width="52" height="52" alt="Email" /></a>
 </p>
