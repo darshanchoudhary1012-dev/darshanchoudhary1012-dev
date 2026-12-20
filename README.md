@@ -1,6 +1,6 @@
  <img src="./Photo.jpeg" alt="Darshan Choudhary" width="120" align="right" />
  
- # Hi, I'm Darshan Choudhary 👋
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&pause=1000&color=FFFFFF&vCenter=true&width=700&height=65&lines=Hi%2C+I'm+Darshan+Choudhary+%F0%9F%91%8B" alt="Hi, I'm Darshan Choudhary" />
 
 **B.Tech IT Student (3rd Year) | Full-Stack Web Developer**  
 Indore, Madhya Pradesh, India
