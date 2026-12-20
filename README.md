@@ -1,4 +1,4 @@
-<img src="./Photo.jpg" alt="Darshan Choudhary" width="120" align="right" />
+ <img src="./Photo.jpeg" alt="Darshan Choudhary" width="120" align="right" />
  
  # Hi, I'm Darshan Choudhary 👋
 
