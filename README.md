@@ -1,16 +1,42 @@
-## Hi there 👋
+ # Hi, I'm Darshan Choudhary 👋
 
-<!--
-**darshanchoudhary1012-dev/darshanchoudhary1012-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech IT Student (3rd Year) | Full-Stack Web Developer**  
+Indore, Madhya Pradesh, India
 
-Here are some ideas to get you started:
+I build practical web applications, student portals, and automation tools using JavaScript, React, Node.js, and SQL. Currently focused on strengthening Data Structures & Algorithms, Core CS fundamentals, and building real-world full-stack projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Faculty Attendance Pass** | Web app with QR code entry/exit scanning, geo-fence verification, and CSV export functionality. | JavaScript, Web App, QR API | [Code](#) |
+| **Swift Cart** | Full-stack E-Commerce web application (Minor Project) built with backend data handling. | Node.js, HTML/CSS, JS | [Code](#) |
+| **RGPV Academic Notes Portal** | Student portal with login protection and search filtering for academic notes. | HTML, CSS, JS, GitHub Pages | [Live](#) • [Code](#) |
+| **E-Local Store (Kirana Store)** | Full-stack web application for local store management and online browsing. | Node.js, Express, MySQL | [Code](#) |
+| **College Bus Route Finder** | Route search interface for students along with a separate admin management panel. | HTML, CSS, JavaScript | [Code](#) |
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+- **Languages:** JavaScript, Java, C++, Python, SQL
+- **Frontend:** HTML5, CSS3, React, Tailwind CSS
+- **Backend & Database:** Node.js, Express.js, MySQL, MongoDB, Google Apps Script
+- **Tools & Deployment:** Git, GitHub, VS Code, Android Studio, MySQL Workbench, Netlify, Render
+
+---
+
+### 📜 Certifications
+- **Programming in Java & Modern C++** — SWAYAM-NPTEL
+- **Introduction to Cybersecurity & Modern AI** — Cisco Networking Academy
+- **Public Speaking** — SWAYAM-NPTEL
+
+---
+
+### 📫 Connect with Me
+- **Portfolio:** [Your Portfolio Link](#)
+- **LinkedIn:** [Your LinkedIn Link](#)
+- **GitHub:** [github.com/darshanchoudhary1012-dev](https://github.com/darshanchoudhary1012-dev)
+- **Email:** [Your Email Here]
