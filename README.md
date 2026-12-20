@@ -11,11 +11,11 @@ I build practical web applications, student portals, and automation tools using 
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Faculty Attendance Pass** | Web app with QR code entry/exit scanning, geo-fence verification, and CSV export functionality. | JavaScript, Web App, QR API | (https://faculty-attendance-system.onrender.com/)
-| **Swift Cart** | Full-stack E-Commerce web application (Minor Project) built with backend data handling. | Node.js, HTML/CSS, JS | (https://swiftcard-shop.onrender.com/)
+| **Faculty Attendance Pass** | Web app with QR code entry/exit scanning, geo-fence verification, and CSV export functionality. | JavaScript, Web App, QR API | https://faculty-attendance-system.onrender.com/
+| **Swift Cart** | Full-stack E-Commerce web application (Minor Project) built with backend data handling. | Node.js, HTML/CSS, JS | https://swiftcard-shop.onrender.com/
 | **RGPV Academic Notes Portal** | Student portal with login protection and search filtering for academic notes. | HTML, CSS, JS, GitHub Pages | 
 | **E-Local Store (Kirana Store)** | Full-stack web application for local store management and online browsing. | Node.js, Express, MySQL | 
-| **College Bus Route Finder** | Route search interface for students along with a separate admin management panel. | HTML, CSS, JavaScript | ( https://college-bus-website.onrender.com/)
+| **College Bus Route Finder** | Route search interface for students along with a separate admin management panel. | HTML, CSS, JavaScript | https://college-bus-website.onrender.com/
 
 ---
 
