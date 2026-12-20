@@ -36,7 +36,7 @@ I build practical web applications, student portals, and automation tools using 
 ---
 
 ### 📫 Connect with Me
-- **Portfolio:** [Your Portfolio Link](#)
-- **LinkedIn:** [Your LinkedIn Link](#)
+- **Portfolio:** [https://darshanchoudhary1012-dev.github.io/Portfolio/](#)
+- **LinkedIn:** [ https://www.linkedin.com/in/darshan-choudhary1012/](#)
 - **GitHub:** [github.com/darshanchoudhary1012-dev](https://github.com/darshanchoudhary1012-dev)
-- **Email:** [Your Email Here]
+- **Email:** [darshanchoudhary1012@gmail.com]
